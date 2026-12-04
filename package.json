@@ -16,7 +16,7 @@
     "@astrojs/check": "^0.9.9",
     "@astrojs/node": "^10.1.0",
     "@astrojs/svelte": "^8.1.0",
-    "@tailwindcss/typography": "^0.5.19",
+    "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.2.4",
     "astro": "^6.3.1",
     "pocketbase": "^0.27.0",
